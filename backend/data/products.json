@@ -1,0 +1,22 @@
+[
+  { "id": 1, "name": "Laptop", "price": 999.99, "description": "Electronics" },
+  {
+    "id": 2,
+    "name": "Smartphone",
+    "price": 699.99,
+    "description": "Electronics"
+  },
+  { "id": 3, "name": "Desk Chair", "price": 89.99, "description": "Furniture" },
+  {
+    "id": 4,
+    "name": "Book: JavaScript Basics",
+    "price": 29.99,
+    "description": "Books"
+  },
+  {
+    "id": 5,
+    "name": "Wireless Mouse",
+    "price": 25.99,
+    "description": "Electronics"
+  }
+]
